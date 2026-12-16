@@ -1,0 +1,14 @@
+{
+  "steps" : 364,
+  "breaks" : [
+    215,
+    267,
+    312
+  ],
+  "milkML" : 34.233236912227994,
+  "frameRate" : 60,
+  "angleDegrees" : 270,
+  "replayPixelIdentical" : true,
+  "tool" : "pour",
+  "cutAndRelease" : true
+}

@@ -1,0 +1,66 @@
+Sway · 自由拉花 1.6（17）
+
+控流练习版：横拖杯面上方的方向键可连续转向，轻点切换固定和自由。点扩散键轮换到「定点」，可沿壶嘴轨迹留沫。在设置的「实时拉花」中选择原速、¾ 速或半速。作品架的回看速度单独设置。四格对比见「验证结果/同轨迹-方向定点慢练.gif」。
+
+触屏模式默认「指下落奶」。在「设置 → 输入与手感 → 触屏落点」可切换为「稍靠前」或「更靠前」。之前手动选过的偏移继续生效。自由倒奶时，空杯中央的两段浅金色弧线提示可以按下的位置。按住后弧线移到实际落点，出奶越多提示越淡。若手持手机时感觉落奶偏下，可在同一设置区用「落点上下微调」的减号上移落点，每格 1 pt，默认居中。杯面的短奶流随壶高和流量变化，松手后收细消失。
+
+打开 PourLab.xcodeproj。PourLab 是 iPhone 应用，内嵌 PourWrist 手表应用。
+
+点主杯面的「学习」进入作品参考或手法练习。作品参考收录 39 杯，可按圣诞作品、经典花型、花草植物、动物、山海风景、天空星象筛选。点作品看结构，点图可放大，点「看完整回放」可观看同一杯的原始倒奶记录。新增作品还可拆练该杯的关键动作，例如银杏叶脉、鱼鳍或星环。天鹅的摆翼、侧拉和弯颈参考了 Nick Vink 的天鹅教程（https://www.lattiz.com/en/learn-how-make-perfect-latte-art-swan-smart-milk-solution-lattiz）。进阶作品均以 Sway 的壶位、高度、流量和工具操作记录保存。
+
+作品回放可以随时开关「落点提示」，速度可选原速、半速或四分之一速。提示开启时，杯面弧线标记实际落点，下方按录制顺序显示笔数、抬壶与收流动作、壶高及流量。点暂停可以在原位观察。花环半速录屏见「验证结果/圣诞花环-半速手法回放.mp4」。
+
+39 件作品均可从详情点「从空杯开始整杯跟练」，回到主杯面练习全部笔画。整杯跟练按示范中各笔的倒奶时间和流量预留奶量，一笔慢慢画或在落点多停一会儿，奶沫仍会铺开。主杯面金圈标示当前目标，连续细线标示接下来的路线，较长的路线有一个方向箭头。练习中的「看示范」从当前笔开始，可以慢放，返回后继续。
+
+手法页共 7 门经典课程和 30 个单项动作。新课可以分段看单翼郁金香、双瓣郁金香、四叠郁金香和并蒂双心。点「去练习」回到首页杯面，左侧调壶高，右侧调流量。按住出奶，移动铺形，松手收流。偏离金圈时可以边倒边调整，教学提示只影响动作进度。单项分为落点与控流、曲线与收尖、转折与留白、组合与构图。点动作图进入分解，读起点、行进和收流方法，再看完成标准。可以半速或四分之一速只看这一组笔迹，也可从列表直接开练。
+
+白心、郁金香、蕨叶共有 12 个教学阶段。在动作页点阶段，可以暂停阅读「这一段怎么做」「观察杯面」「常见问题」。播放时循环本段，「查看完整动作」恢复整杯播放。首页实操时杯柄朝下，从右向左穿心。作品参考、成品和学习示范以杯柄朝右展示，白心的尖朝向观看者，整杯示范收笔时达到 90 mL。跟练时照着实时金圈调壶高、调流量、移动或松手；方向或奶量偏差会收到对应提示。完成记录代表走完动作，花型可用回放复查。
+
+第一次怎么倒
+把 iPhone 放稳，打开 Sway 并停在杯面。拿一个轻便空杯，把手表戴在实际持杯手上，在表上选左手或右手。杯口向上，朝手机杯心稳住半秒；轻震后按自然倒奶方向试倾，再扶正。起始位置对应低壶，不需要手机摄像头。
+
+想先试手，点「只试落点」。看 iPhone 的细金圈：摆腕移动落点，上提或下放前臂调壶高。这个模式只移动光标、只读显示壶高，倾杯也不会出奶、不会写入回放。确认方向后点「开始拉花」。扶正后再倾杯才出奶；回正立即收流。若要拉心，先低位倾杯铺开，收细流并顺势上提，同时让落点穿过中心，最后扶正停奶。表冠不参与任何壶高操作。
+
+手表按重力方向分析短时间内的上下移动，连续改变虚拟高度（0–100%）。不是测量杯口离桌面多少厘米。保持杯口角度，用整个前臂自然抬起或放低；停手后高度保持。只左右摆杯、只转动手腕或非常慢的匀速移动不应被当作有意抬壶；太轻、太慢的动作可能检测不到，换成稍明确的一小段上下移动。即使抬壶也不会替你生成花型。
+
+短暂返回
+离开前台立即停奶。同一持杯手和佩戴设置在 45 秒内回来，用之前的握姿对准杯心、扶正半秒，可跳过第二次试倾；手机若仍在腕控，只恢复试摆，不会自动出奶；如果已切回触屏，手表不会抢回杯面。点「开始拉花」才可再次倒。超过时间或扶正姿态不匹配，回到完整校准；换手、改握法或换杯时可主动重校。用相同姿态握另一只杯子，手表无法识别杯子本身。App 冷启动只记住左右手，不记住握姿。两端保持前台，遇到断连或样本超时会停奶。
+
+可复现的动作检查（macOS，在本目录）
+  xcrun swiftc -O Wrist/RelativeLift.swift Checks/AutoHeight/main.swift -o /tmp/lift15 && /tmp/lift15
+  xcrun swiftc -O Wrist/WristPourCore.swift Checks/ReturnToCup/main.swift -o /tmp/return15 && /tmp/return15
+  xcrun swiftc -O Wrist/WristPourCore.swift Checks/WristPour/main.swift -o /tmp/pose15 && /tmp/pose15
+  xcrun swiftc -O Core/LatteFluidEngine.swift Wrist/WristPourCore.swift Wrist/RelativeLift.swift Checks/WristHeart/main.swift -o /tmp/wrist-heart15 && /tmp/wrist-heart15
+以上使用合成运动。最后一项把左右手的姿态和上下动作一起送入实际 Metal 杯面，检查铺心、收细穿心，以及扶正后奶量和画面均不再变化。配对模拟器的通信诊断只存在于 Debug 模拟器构建；不进入实体设备或 Release。物理舒适度、不同杯重、极慢抬杯和系统息屏时机需要在实体 Apple Watch 检验。
+
+前一构建验证记录（1.6 build 15）
+iPhone 与内嵌 Apple Watch 应用均已完成未签名 Release 构建。配对模拟器通过实际 WatchConnectivity 发送合成动作：手机杯面收到左右试摆，试摆增加 0 mL；出奶时杯面两侧都有新增奶量；壶高从约 6% 连续升至约 93%，停手后保持，再下放回约 6%；停奶后增加 0 mL。百分比是这段合成动作的结果，不代表物理距离。手表左右手记忆、手机腕控只读壶高和切回触屏保杯、单心跟练入口均通过界面测试。Xcode 本次只列出实体 iPhone，没有实体 Apple Watch 安装目标，未覆盖手机旧版，也未进行真表试戴。
+
+沿用的 1.6（13）手机引擎与图鉴
+在触屏模式下，左下滑动控制虚拟壶高，原地按住渐进抬壶；右下控制模拟流量，另一只手移动落点。模拟低壶左右摆动并缓慢后退，能叠出有间隔的纹路。从当前位置收细流并抬壶穿过中线。自由模式不读取花型轨迹或贴图。构建 17 已用同一引擎重做全部 6 项手势实验模拟图，并加入了独立的进阶作品馆。模拟图不作为真实教学样张。咖啡师原作者来源在独立列表中保留，心形实验另附两种动作参照。
+
+直接移植的代码
+Guy Ettinger / PourMyFriends，MIT，锁定提交 60d740babcb9ebe5611c5df3bdef793f2ce63b09：
+https://github.com/guyettinger/PourMyFriends/tree/60d740babcb9ebe5611c5df3bdef793f2ce63b09/components/screens/Rosetta/shaders
+macCormack.frag 的往返输运误差修正及邻域限制、splat.frag 的横向推流核已经转换为 Metal，实际接入杯面更新。用我们的入奶位移和杯界处理；将往返读回合并进修正阶段，只校正浮奶和厚度，随后才加入新奶。利用低壶横摆速度控制横推及新奶带宽度，按本版壶高与流量控制收尾拖动。没有引入第三方素材、模板、JS 应用或依赖。ThirdParty/PourMyFriends 保留上游原始文件和 MIT 原文，iPhone 应用内附完整版权声明。
+另核对了 Yode0419/LatteArt、OmraCoffee/LatteArtSimulator，所查提交没有明确项目许可，未复制。PavelDoGreat 的通用 WebGL 染料流体项目只作技术对照。
+
+如何复现（macOS + Xcode + Metal；在本目录运行）
+  xcrun swiftc -O Core/LatteFluidEngine.swift Checks/HeartTrace/main.swift -o /tmp/pour13-trace
+  /tmp/pour13-trace /tmp/pour13-cups
+  xcrun swiftc -O Core/LatteFluidEngine.swift Checks/GestureVariants/main.swift -o /tmp/pour13-variants
+  /tmp/pour13-variants /tmp/pour13-gesture-cups
+  xcrun swiftc -O Core/LatteFluidEngine.swift Checks/main.swift -o /tmp/pour13-checks && /tmp/pour13-checks
+前两个命令只向引擎发壶位、壶高、流量和时间，不在 App target 内。可比较标准摆、慢摆、镜像、宽摆和直拉不摆；另有单心、叠层、自由线和高壶对照。
+
+为什么以前像白扇
+穿心前已经有浅弧线，但宽奶带和反复采样让叶片之间缺少明显咖啡缝。仅屏蔽旧原型在最后一笔新写入的白奶，扇形几乎不变；只关掉对旧纹的拖动，弧线保住，却穿不出中脉。仅把网格从 512² 加到 1024² 仍然是白扇。单独移植误差修正会让细纹清楚些；实际优化还让快速横摆的推流范围比表面的白奶带宽，收尾细流也不再拖动那么大一片。新版叶间有可见棕缝；顶部偏双心，底部纹路仍然偏紧，并非已达到咖啡师实拍。
+
+上一版的引擎验证（14 未改动引擎）
+同一段单心手势，两版在同一原始奶量阈值（0.46）下均为 254 格宽、256 格高，轮廓交并比约 96.8%，不是逐像素相同。空杯全图、同角度杯柄选区与上一版逐像素相同。生产源码与用于测量的七张图逐像素一致。慢摆、宽摆和镜像摆都重新渲染；完全不摆时不出现一排叶片。
+原有近杯沿门槛未动（每侧 >450 个亮奶像素）：1.6（12）为 145 / 419，此版为 478 / 691。它度量推开的范围，不代表已经接近实拍。连续壶高、杯量和液面、雕花不加奶、撤销还原、清空及 Mac 离线步耗时检查均通过；Mac 耗时不代表 iPhone 性能。
+iOS、watchOS Release 均已完成未签名构建。iPhone 模拟器中的图鉴和控件、倒奶收尾、单心实拍链接与跟练入口的自动化检查均通过。开源许可已核实进入 iOS Release 包。未测试实体手表的动作延迟与手感。
+
+学习版作品截屏复现
+每件作品的原始录制保存在 Phone/Assets.xcassets/Pour_*.dataset/cup.json。LearningTests/testCaptureActualRecordedWorks 逐杯打开作品回放、播放至结束、截取 workReplaySurface。用 xcrun xcresulttool export attachments --path 测试结果.xcresult --output-path 截图目录 导出附件，再运行 python3 Checks/VisualAtlas/import_work_shots.py 截图目录，即可按作品 ID 将原始 PNG 放回图集。Checks/VisualAtlas/package.py 负责基础手法的示范帧与跟练数据。
+仅复现圣诞十杯时，运行 LearningTests/testCaptureChristmasWorks，再将导出附件目录传给 python3 Checks/VisualAtlas/import_work_shots.py 截图目录 --christmas。

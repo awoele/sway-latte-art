@@ -1,0 +1,72 @@
+{
+  "heart": {
+    "recordedEvents": 599,
+    "milkML": 90,
+    "source": "LatteFluidEngine.stepTouch",
+    "pixelIdenticalReplay": true,
+    "width": 1000,
+    "workRotation": -1.570796251296997,
+    "practiceRotation": -1.570796251296997,
+    "practiceFrames": 121
+  },
+  "tulip": {
+    "pixelIdenticalReplay": true,
+    "milkML": 90,
+    "recordedEvents": 710,
+    "width": 1000,
+    "workRotation": -1.570796251296997,
+    "practiceFrames": 141,
+    "source": "LatteFluidEngine.stepTouch",
+    "practiceRotation": -1.570796251296997
+  },
+  "leaf": {
+    "pixelIdenticalReplay": true,
+    "milkML": 90,
+    "recordedEvents": 759,
+    "width": 1000,
+    "workRotation": -1.570796251296997,
+    "practiceFrames": 153,
+    "source": "LatteFluidEngine.stepTouch",
+    "practiceRotation": -1.570796251296997
+  },
+  "wing": {
+    "pixelIdenticalReplay": true,
+    "milkML": 90,
+    "recordedEvents": 725,
+    "width": 1000,
+    "workRotation": -1.570796251296997,
+    "practiceFrames": 144,
+    "source": "LatteFluidEngine.stepTouch",
+    "practiceRotation": -1.570796251296997
+  },
+  "duotulip": {
+    "pixelIdenticalReplay": true,
+    "milkML": 90,
+    "recordedEvents": 685,
+    "width": 1000,
+    "workRotation": -1.570796251296997,
+    "practiceFrames": 136,
+    "source": "LatteFluidEngine.stepTouch",
+    "practiceRotation": -1.570796251296997
+  },
+  "quadtulip": {
+    "pixelIdenticalReplay": true,
+    "milkML": 90,
+    "recordedEvents": 748,
+    "width": 1000,
+    "workRotation": -1.570796251296997,
+    "practiceFrames": 148,
+    "source": "LatteFluidEngine.stepTouch",
+    "practiceRotation": -1.570796251296997
+  },
+  "twinheart": {
+    "pixelIdenticalReplay": true,
+    "milkML": 90,
+    "recordedEvents": 972,
+    "width": 1000,
+    "workRotation": -1.570796251296997,
+    "practiceFrames": 196,
+    "source": "LatteFluidEngine.stepTouch",
+    "practiceRotation": -1.570796251296997
+  }
+}

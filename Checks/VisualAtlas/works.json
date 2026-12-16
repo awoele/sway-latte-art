@@ -1,0 +1,138 @@
+[
+  {
+    "id": "heart",
+    "trace": "../../Phone/Assets.xcassets/Pour_heart.dataset/cup.json",
+    "seed": 9,
+    "phases": [
+      "高位融合",
+      "贴面铺心",
+      "抬壶穿心"
+    ],
+    "starts": [
+      0,
+      257,
+      522
+    ],
+    "title": "经典白心",
+    "reference": "https://www.latteartguide.com/latte-art-heart/"
+  },
+  {
+    "id": "tulip",
+    "trace": "../../Phone/Assets.xcassets/Pour_tulip.dataset/cup.json",
+    "seed": 6,
+    "phases": [
+      "高位融合",
+      "低壶推底瓣",
+      "断流再推",
+      "退回点顶心",
+      "抬壶穿心"
+    ],
+    "starts": [
+      0,
+      218,
+      327,
+      415,
+      633
+    ],
+    "title": "三层郁金香",
+    "reference": "https://www.lattiz.com/en/learn-how-make-perfect-latte-art-tulip-smart-milk-solution-lattiz"
+  },
+  {
+    "id": "leaf",
+    "trace": "../../Phone/Assets.xcassets/Pour_leaf.dataset/cup.json",
+    "seed": 4,
+    "phases": [
+      "高位融合",
+      "横摆退壶",
+      "收小摆幅",
+      "沿中线穿过"
+    ],
+    "starts": [
+      0,
+      434,
+      676,
+      694
+    ],
+    "title": "蕨叶",
+    "reference": "https://www.latteartguide.com/rosetta-latte-art/"
+  },
+  {
+    "id": "wing",
+    "trace": "../../Phone/Assets.xcassets/Pour_wing.dataset/cup.json",
+    "seed": 7,
+    "phases": [
+      "高位融合",
+      "摆出翼纹",
+      "分次推心",
+      "穿心收尾"
+    ],
+    "starts": [
+      0,
+      172,
+      339,
+      648
+    ],
+    "title": "单翼郁金香",
+    "reference": "https://www.latteartguide.com/latte-art-wave-tulip/"
+  },
+  {
+    "id": "duotulip",
+    "title": "双瓣郁金香",
+    "phases": [
+      "高位融合",
+      "低壶推底瓣",
+      "双瓣合顶",
+      "抬壶穿心"
+    ],
+    "starts": [
+      0,
+      275,
+      390,
+      608
+    ],
+    "seed": 6,
+    "trace": "../../Phone/Assets.xcassets/Pour_duotulip.dataset/cup.json"
+  },
+  {
+    "id": "quadtulip",
+    "title": "四叠郁金香",
+    "phases": [
+      "高位融合",
+      "低壶推底瓣",
+      "断流再推",
+      "第三层短推",
+      "退回点顶心",
+      "抬壶穿心"
+    ],
+    "starts": [
+      0,
+      173,
+      270,
+      348,
+      426,
+      671
+    ],
+    "seed": 6,
+    "trace": "../../Phone/Assets.xcassets/Pour_quadtulip.dataset/cup.json"
+  },
+  {
+    "id": "twinheart",
+    "title": "并蒂双心",
+    "phases": [
+      "高位融合",
+      "主心铺肩",
+      "主心收尖",
+      "小心换位",
+      "伴心收尖"
+    ],
+    "starts": [
+      0,
+      262,
+      566,
+      617,
+      921
+    ],
+    "seed": 9,
+    "trace": "../../Phone/Assets.xcassets/Pour_twinheart.dataset/cup.json"
+  }
+]

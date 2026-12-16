@@ -1,0 +1,392 @@
+[
+  {
+    "id": "wreath",
+    "title": "冬青丝带花环",
+    "asset": "Work_wreath",
+    "focus": "叶对、浆果与蝴蝶结",
+    "study": "先沿外圈看，每对叶子共用一个起点，叶尖朝同一方向转。到丝带的结心，落点换成两段向外翻的弧线，用一个白点扎住结心。",
+    "practiceID": "tulip",
+    "practiceTitle": "拆练断流换位",
+    "collection": "christmas"
+  },
+  {
+    "id": "stag",
+    "title": "星夜驯鹿",
+    "asset": "Work_stag",
+    "focus": "鹿角的分叉与面部留白",
+    "study": "从双耳向上找角根，主枝用较长的弧，侧枝逐笔提壶变细。再看鼻梁两侧保留的咖啡色，它把面部和鹿角分开。",
+    "practiceID": "heart",
+    "practiceTitle": "拆练移动收细",
+    "collection": "christmas"
+  },
+  {
+    "id": "fir",
+    "title": "树梢上的星",
+    "asset": "Work_fir",
+    "focus": "分层枝条与星形树冠",
+    "study": "从最窄的一对枝条往树根方向看，每靠近树根一层，横移距离多一点。枝端抬壶收细，树顶五角星单独落奶，和树冠留出间隙。",
+    "practiceID": "leaf",
+    "practiceTitle": "拆练摆幅变化",
+    "collection": "christmas"
+  },
+  {
+    "id": "cottage",
+    "title": "姜饼雪屋",
+    "asset": "Work_cottage",
+    "focus": "糖霜屋檐与雪地小径",
+    "study": "先看三角屋脊和两边的糖霜小弧。窗格靠短线交叉，小径从门口向外拉开，屋檐、窗格和小径用了三种粗细。",
+    "practiceID": "heart",
+    "practiceTitle": "拆练细线收尾",
+    "collection": "christmas"
+  },
+  {
+    "id": "sleigh",
+    "title": "满载礼物的雪橇",
+    "asset": "Work_sleigh",
+    "focus": "卷起的车头与双层滑轨",
+    "study": "沿车厢上缘移到车头，观察奶线如何折回形成卷头。车底的滑轨另起一笔，中间留着完整的咖啡色缝隙。",
+    "practiceID": "heart",
+    "practiceTitle": "拆练连续转向与收流",
+    "collection": "christmas"
+  },
+  {
+    "id": "crystal",
+    "title": "六棱冰晶",
+    "asset": "Work_crystal",
+    "focus": "六向分枝与菱形留白",
+    "study": "从中央六边形顺着任一根主轴看。两侧短枝成对伸出，壶嘴在枝梢收细；轴与轴之间用小菱形填空。",
+    "practiceID": "leaf",
+    "practiceTitle": "拆练主轴与分枝",
+    "collection": "christmas"
+  },
+  {
+    "id": "snowman",
+    "title": "礼帽雪人",
+    "asset": "Work_snowman",
+    "focus": "礼帽的倾角与围巾",
+    "study": "帽檐略斜，帽檐旁的小圆弧是脸。围巾的白边横过两团雪的交界，鼻尖、纽扣和树枝手都要断流再换落点。",
+    "practiceID": "tulip",
+    "practiceTitle": "拆练分次落奶",
+    "collection": "christmas"
+  },
+  {
+    "id": "bells",
+    "title": "冬青双铃",
+    "asset": "Work_bells",
+    "focus": "铃口椭圆与丝带结",
+    "study": "看左右铃身各自倾斜的方向。铃口用弧线绕回起点，再断流点出铃舌；两只铃的之间再落丝带和冬青叶。",
+    "practiceID": "tulip",
+    "practiceTitle": "拆练停奶与换位",
+    "collection": "christmas"
+  },
+  {
+    "id": "candle",
+    "title": "平安夜烛火",
+    "asset": "Work_candle",
+    "focus": "火焰内芯与蜡泪",
+    "study": "外焰从低处回弯，里面留下窄窄的咖啡色；再用更细的流量补亮火芯。烛台旁的尖叶靠连续折向形成。",
+    "practiceID": "heart",
+    "practiceTitle": "拆练回弯收尖",
+    "collection": "christmas"
+  },
+  {
+    "id": "bauble",
+    "title": "圣诞橱窗挂球",
+    "asset": "Work_bauble",
+    "focus": "弧形织带与菱格",
+    "study": "先看圆腹上的两道弧线，它们沿球腹弯曲。带内每个菱格都断流换位，顶部的挂环和蝴蝶结最后合成悬挂的轮廓。",
+    "practiceID": "tulip",
+    "practiceTitle": "拆练断流定位",
+    "collection": "christmas"
+  },
+  {
+    "id": "swallowtail",
+    "title": "月纹凤尾蝶",
+    "asset": "Work_swallowtail",
+    "focus": "透光翼脉与成对眼斑",
+    "study": "先看两枚眼斑里留下的咖啡色，再沿翅尖往内看。较高的壶位先铺浅色翼膜，降壶后分段拉出白色主脉。左右翅分别倒，尾翼最后收细。",
+    "practiceID": "heart",
+    "practiceTitle": "拆练抬壶收细",
+    "collection": "animals"
+  },
+  {
+    "id": "breaker",
+    "title": "潮生远岫",
+    "asset": "Work_breaker",
+    "focus": "浪爪里的留白",
+    "study": "从浪背顺着白纹追到浪尖。几道奶流在浪头折返，围出一块深色水面。小浪与远山用较细的奶流分出远近。",
+    "practiceID": "heart",
+    "practiceTitle": "拆练移动中收流",
+    "collection": "scenes"
+  },
+  {
+    "id": "camellia",
+    "title": "重瓣山茶",
+    "asset": "Work_camellia",
+    "focus": "三圈错瓣与侧芽",
+    "study": "从花心向外找三圈错开的花瓣，再沿细枝找到花苞和尖叶。放大看，瓣间的咖啡色细缝正是上一次提壶留下的位置。",
+    "practiceID": "tulip",
+    "practiceTitle": "拆练分次落奶",
+    "collection": "plants"
+  },
+  {
+    "id": "swan",
+    "title": "掠水天鹅",
+    "asset": "Work_swan",
+    "focus": "翼纹、颈线与水痕",
+    "study": "先看尾翼连续摆出的白纹，再从胸口沿 S 形的颈线找到鸟喙。最后两道细流贴着腹侧，和身体之间留一线水面。",
+    "practiceID": "leaf",
+    "practiceTitle": "拆练横摆退壶",
+    "collection": "animals"
+  },
+  {
+    "id": "heart",
+    "title": "经典白心",
+    "asset": "Work_heart",
+    "focus": "两瓣与心尖",
+    "study": "先沿白边看两瓣的肩部，再从心窝沿中线看到尖端。把手指盖住心尖，剩下的轮廓仍应饱满。",
+    "practiceID": "heart",
+    "practiceTitle": "练贴面铺心",
+    "collection": "classic"
+  },
+  {
+    "id": "tulip",
+    "title": "三层郁金香",
+    "asset": "Work_tulip",
+    "focus": "花瓣之间的咖啡线",
+    "study": "从外往内数三次落奶。看每层白瓣之间留下的褐色细线，再看中央的小心怎样和下层连在一起。",
+    "practiceID": "tulip",
+    "practiceTitle": "练断流推叠",
+    "collection": "classic"
+  },
+  {
+    "id": "leaf",
+    "title": "蕨叶",
+    "asset": "Work_leaf",
+    "focus": "叶脉与留白",
+    "study": "先顺着中轴找到两端，再看两侧叶片之间的咖啡色缝隙。靠近细端，两侧摆幅逐渐变小。",
+    "practiceID": "leaf",
+    "practiceTitle": "练横摆退壶",
+    "collection": "classic"
+  },
+  {
+    "id": "wing",
+    "title": "展翼郁金香",
+    "asset": "Work_wing",
+    "focus": "翼纹环抱花心",
+    "study": "先看两侧细纹怎样托住中间的白瓣，再单看中央逐层变小的花心。可以先拆练中央的推叠动作。",
+    "practiceID": "wing",
+    "practiceTitle": "学单翼郁金香",
+    "collection": "classic"
+  },
+  {
+    "id": "ginkgo",
+    "title": "双扇银杏",
+    "collection": "plants",
+    "asset": "Work_ginkgo",
+    "focus": "扇缘与放射叶脉",
+    "study": "从大叶的柄端向外铺开大扇面，再从同一根部向不同方向拉叶脉。旁边的小扇倾斜落下，两片叶子的纹路各自指向自己的根。",
+    "practiceTitle": "练扇根放射排线",
+    "drillID": "veins"
+  },
+  {
+    "id": "iris",
+    "title": "春庭鸢尾",
+    "collection": "plants",
+    "asset": "Work_iris",
+    "focus": "三瓣拱合与花心留白",
+    "study": "先从茎根向花心拉花茎，再分笔铺叶。外瓣张得宽，中瓣朝花尖合拢，最后在三瓣交点落一颗花心。",
+    "practiceTitle": "练外瓣折返叠心",
+    "drillID": "petal"
+  },
+  {
+    "id": "lilybell",
+    "title": "垂枝铃兰",
+    "collection": "plants",
+    "asset": "Work_lilybell",
+    "focus": "弧形枝干与低垂花钟",
+    "study": "先从茎根拉出长弧，在枝根处铺两片叶。三个花钟由枝梢往回排列，每个先接短梗，再绕出起伏的钟口，断流后点花蕊。",
+    "practiceTitle": "练波口回环点蕊",
+    "drillID": "bellmouth"
+  },
+  {
+    "id": "peacock",
+    "title": "七翎开屏",
+    "collection": "animals",
+    "asset": "Work_peacock",
+    "focus": "扇形排羽与眼斑",
+    "study": "沿扇面逐根起羽轴，短羽枝从两侧向外挑。每根末端绕回形成眼斑，留出咖啡色，最后在扇根接上弯颈。",
+    "practiceTitle": "练羽轴交替挑枝",
+    "drillID": "pinion"
+  },
+  {
+    "id": "koi",
+    "title": "双鲤环游",
+    "collection": "animals",
+    "asset": "Work_koi",
+    "focus": "弧形鱼身与分叉尾鳍",
+    "study": "顺着弯曲的鱼背铺出厚薄，再转到鱼腹两侧分笔挑鳍。画完一尾再转半圈起第二尾，中央留出一片水。",
+    "practiceTitle": "练双弧挑出鱼鳍",
+    "drillID": "fishfin"
+  },
+  {
+    "id": "medusa",
+    "title": "潮汐水母",
+    "collection": "animals",
+    "asset": "Work_medusa",
+    "focus": "扇贝形裙边与波浪触须",
+    "study": "先围出伞帽，沿裙边连续起伏四次。断流后逐根画触须，中间最长，两侧逐步缩短，末端抬壶收细。",
+    "practiceTitle": "练四连弧裙边",
+    "drillID": "scallop"
+  },
+  {
+    "id": "moonhare",
+    "title": "星下长耳兔",
+    "collection": "animals",
+    "asset": "Work_moonhare",
+    "focus": "长耳折返与断流换位",
+    "study": "先围出长耳，再从耳根接出圆脸。两侧眼睛各走一小段弧，胡须另起细线，留出眼鼻之间的咖啡色。",
+    "practiceTitle": "练长耳折返回线",
+    "drillID": "ear"
+  },
+  {
+    "id": "sail",
+    "title": "晨风双帆",
+    "collection": "scenes",
+    "asset": "Work_sail",
+    "focus": "双帆间隙与船下水纹",
+    "study": "先立桅杆，在桅杆两侧分别画帆，留出一条直缝。船舷折返闭合后，在船底另起三道渐短的水纹。",
+    "practiceTitle": "练弧腹转直边",
+    "drillID": "sailfold"
+  },
+  {
+    "id": "beacon",
+    "title": "潮线灯塔",
+    "collection": "scenes",
+    "asset": "Work_beacon",
+    "focus": "收窄塔身与斜纹",
+    "study": "先从塔底向塔顶走，折过窄塔顶再走回塔基。灯室在塔顶另起，最后加两道斜纹、两侧灯光和塔基旁的海岸线。",
+    "practiceTitle": "练窄顶双折线",
+    "drillID": "tower"
+  },
+  {
+    "id": "alpine",
+    "title": "雪岭倒影",
+    "collection": "scenes",
+    "asset": "Work_alpine",
+    "focus": "峰顶转折与远近水纹",
+    "study": "一笔越过两座山峰，山口处收住。再在每座峰顶内侧折出积雪边缘，水纹从两侧往中间收短。",
+    "practiceTitle": "练连续折出双峰",
+    "drillID": "ridge"
+  },
+  {
+    "id": "saturn",
+    "title": "绕星而行",
+    "collection": "sky",
+    "asset": "Work_saturn",
+    "focus": "椭圆前环与背面遮挡",
+    "study": "先围出行星圆面。前侧光环一笔贯过，后侧只画行星两旁露出的弧，最后才点亮周边的星。",
+    "practiceTitle": "练前后环遮挡",
+    "drillID": "orbit"
+  },
+  {
+    "id": "balloon",
+    "title": "风起云间",
+    "collection": "sky",
+    "asset": "Work_balloon",
+    "focus": "鼓面收束与悬挂吊篮",
+    "study": "从球囊底部一侧向顶端走，越过圆顶，沿另一侧收窄。两根内弧贴着鼓面弯向底部，吊绳与篮筐分别落笔。",
+    "practiceTitle": "练对称鼓面收束",
+    "drillID": "meridian"
+  },
+  {
+    "id": "duotulip",
+    "title": "双瓣郁金香",
+    "asset": "Work_duotulip",
+    "collection": "classic",
+    "focus": "两次落壶与一笔穿心",
+    "study": "底瓣先铺宽，松手退到第一瓣后方，再贴面送出第二瓣。趁顶瓣仍小，沿花心中线收流穿过两瓣。",
+    "practiceID": "duotulip",
+    "practiceTitle": "学双瓣衔接"
+  },
+  {
+    "id": "quadtulip",
+    "title": "四叠郁金香",
+    "asset": "Work_quadtulip",
+    "collection": "classic",
+    "focus": "逐层缩短推距",
+    "study": "每次断流后沿花轴退一小步，下一瓣比上一瓣窄。第四瓣只停一拍，再沿中线穿过四层。",
+    "practiceID": "quadtulip",
+    "practiceTitle": "学四层推叠"
+  },
+  {
+    "id": "twinheart",
+    "title": "并蒂双心",
+    "asset": "Work_twinheart",
+    "collection": "classic",
+    "focus": "主心与伴心的大小对比",
+    "study": "从主心的小圈起手，逐圈铺出主心两肩，再沿主心中线穿尖。松手换到伴心的落点，用更小的圈和更短的穿心行程倒出伴心。",
+    "practiceID": "twinheart",
+    "practiceTitle": "学并蒂双心"
+  },
+  {
+    "id": "dragonfly",
+    "title": "薄翼蜻蜓",
+    "asset": "Work_dragonfly",
+    "collection": "animals",
+    "focus": "四翼留白与长腹收尖",
+    "study": "从翼根分别绕出前后翅，折回时保留细窄的咖啡色。四翼完成后，从胸口沿体轴拉出长腹。",
+    "drillID": "doublewing",
+    "practiceTitle": "拆练关键动作"
+  },
+  {
+    "id": "nautilus",
+    "title": "潮生鹦鹉螺",
+    "asset": "Work_nautilus",
+    "collection": "animals",
+    "focus": "渐宽螺旋与分隔线",
+    "study": "由壳心起笔，连续向外扩大回旋半径。壳壁之间用几笔短弧相连，最外端另接螺口。",
+    "drillID": "shellcoil",
+    "practiceTitle": "拆练关键动作"
+  },
+  {
+    "id": "wheat",
+    "title": "麦穗三重奏",
+    "asset": "Work_wheat",
+    "collection": "plants",
+    "focus": "分枝麦芒与交错颗粒",
+    "study": "先拉穗轴，再在轴两边交替绕出麦粒。三支麦穗分别向外展开，根部用一条斜带束起。",
+    "drillID": "grainpair",
+    "practiceTitle": "拆练关键动作"
+  },
+  {
+    "id": "papercrane",
+    "title": "风中纸鹤",
+    "asset": "Work_papercrane",
+    "collection": "animals",
+    "focus": "硬折角与翼面留白",
+    "study": "先用连续折线围出双翼，再补翼面上的折痕。喙单独落笔，向外走到尖端立即折回。",
+    "drillID": "paperfold",
+    "practiceTitle": "拆练关键动作"
+  },
+  {
+    "id": "parasol",
+    "title": "檐外听雨",
+    "asset": "Work_parasol",
+    "collection": "scenes",
+    "focus": "伞面分区与回钩",
+    "study": "先走伞顶大弧，再用四个浅弧接住伞沿。另起细流画伞骨，最后沿伞柄连续回钩。",
+    "drillID": "canopy",
+    "practiceTitle": "拆练关键动作"
+  },
+  {
+    "id": "starfall",
+    "title": "彗尾星雨",
+    "asset": "Work_starfall",
+    "collection": "sky",
+    "focus": "星角折返与三层长弧",
+    "study": "先描五角星，再从远端分三笔向星体靠拢。三条尾迹由粗到细，线间保留咖啡底色。",
+    "drillID": "comettail",
+    "practiceTitle": "拆练关键动作"
+  }
+]

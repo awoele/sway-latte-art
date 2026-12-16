@@ -1,0 +1,347 @@
+{
+  "AtlasHeart": {
+    "status": "family",
+    "observation": "Whitley 的实拍能看到三个阶段：沿杯边融合、低位铺出白团、从白团中间穿过。Clive Coffee 的文字示范也采用固定落点。",
+    "difference": "实拍中油脂被推成弧带，两肩略有高低，白团与底色之间有一层浅咖色。模拟的白面仍较平，不能当作同款实拍。",
+    "sources": [
+      {
+        "author": "Whitley / Mocha Mondays",
+        "title": "How to Do: Latte Art (Heart)",
+        "url": "https://mochamondays.home.blog/2019/06/17/how-to-do-latte-art-heart/",
+        "kind": "实拍 · 融合、铺白、穿心与成品"
+      },
+      {
+        "author": "Ivan Bez / Latte Art Guide",
+        "title": "How to Make a Latte Art Heart (Step-by-Step Guide)",
+        "url": "https://www.latteartguide.com/latte-art-heart/",
+        "kind": "原作者分步实拍及成品 · 未看影片"
+      },
+      {
+        "author": "Clive Coffee",
+        "title": "Latte Art: How to Pour a Heart",
+        "url": "https://clivecoffee.com/blogs/learn/latte-art-how-to-pour-a-heart",
+        "kind": "原始教学正文 · 未核画面"
+      },
+      {
+        "author": "European Coffee Trip；教学页署名 Ales Pospisil",
+        "title": "Latte Art For Beginners: How To Pour Heart (Latte Art Tutorial)",
+        "url": "https://europeancoffeetrip.com/latte-art-for-beginners-heart/",
+        "kind": "官方教学页及影片转录 · 未看画面"
+      }
+    ]
+  },
+  "AtlasTulip2": {
+    "status": "family",
+    "observation": "两次推叠后穿心，属于郁金香家族。已核 Lattiz 的分步实拍与多层成品。",
+    "difference": "实拍是多层宽弧瓣，本作为两层；同作者影片说明未明确限定双层。",
+    "sources": [
+      {
+        "author": "Lattiz / FrieslandCampina Professional；示范Rob Clarijs；文字与摄影Joey Rietveld",
+        "title": "the tulip",
+        "url": "https://www.lattiz.com/en/learn-how-make-perfect-latte-art-tulip-smart-milk-solution-lattiz",
+        "kind": "官方分步实拍及多层成品"
+      },
+      {
+        "author": "Coffee to Art",
+        "title": "Latte Art Tutorial - Tulip (How to improve Tulip pattern)",
+        "url": "https://www.youtube.com/watch?v=rDROa7tuz9w",
+        "kind": "原影片页说明及章节 · 未看画面"
+      },
+      {
+        "author": "Seven Miles Coffee Roasters；Josh / Coffee Science and Education Centre",
+        "title": "Latte Art Tulip: A Step by Step Guide",
+        "url": "https://www.youtube.com/watch?v=CW2fpNgENYM",
+        "kind": "原影片页及字幕 · 未看画面"
+      }
+    ]
+  },
+  "AtlasTulip3": {
+    "status": "family",
+    "observation": "三次推叠后穿心。Seven Miles 字幕写明三层，Lattiz 实拍支持推叠家族。",
+    "difference": "本作侧瓣细长、包裹弧度较弱；Lattiz 成品多于三层，影片封面不是完整同款演示。",
+    "sources": [
+      {
+        "author": "Lattiz；示范Rob Clarijs（页面称荷兰拉花锦标赛及Coffee Masters决赛选手）；文字及摄影Joey Rietveld",
+        "title": "Learn how to make the perfect latte art tulip with the smart milk solution",
+        "url": "https://www.lattiz.com/en/learn-how-make-perfect-latte-art-tulip-smart-milk-solution-lattiz",
+        "kind": "官方分步实拍及多层成品"
+      },
+      {
+        "author": "Seven Miles Coffee Roasters；讲解者Josh，Coffee Science and Education Centre",
+        "title": "Latte Art Tulip: A Step by Step Guide",
+        "url": "https://www.youtube.com/watch?v=CW2fpNgENYM",
+        "kind": "原影片页及字幕 · 仅见封面，未看影片"
+      }
+    ]
+  },
+  "AtlasRosetta": {
+    "status": "family",
+    "observation": "连续左右摆动并回退，最后穿心，属于树叶家族。已核 BrewBuds 的步骤与成品原图。",
+    "difference": "已核实拍有回卷包底；本作细羽更均匀，未核到相同轮廓的成品。",
+    "sources": [
+      {
+        "author": "BrewBuds Club / Coffeefusion",
+        "title": "Latte Art Rosetta - Step-by-Step Guide",
+        "url": "https://brewbuds.club/blogs/news/latte-art-rosetta",
+        "kind": "官方分步实拍及成品 · 未看影片"
+      },
+      {
+        "author": "Emilee Bryant",
+        "title": "ROSETTAS (4 STYLES)- LATTE ART TUTORIAL",
+        "url": "https://www.youtube.com/watch?v=ADzT6A-Paec",
+        "kind": "原影片页及字幕 · 未看画面"
+      }
+    ]
+  },
+  "AtlasWingedTulip": {
+    "status": "family",
+    "observation": "先做摆纹翼底，再推入花层并穿心。两位作者的原教学转录支持此家族。",
+    "difference": "所见画面仅为浇注中的封面，部分有遮字；本作的瓣数和翼底轮廓未获成品核验。",
+    "sources": [
+      {
+        "author": "Coffeefusion（现页面频道名 BrewBuds Club）",
+        "title": "Coffeefusion Tutorials - The Wing Tulip Examined",
+        "url": "https://www.youtube.com/watch?v=yzMVZU5IujU",
+        "kind": "原影片页及转录 · 封面有遮字，未核成品"
+      },
+      {
+        "author": "Lance Hedrick",
+        "title": "HOW TO RIPPLE: Pouring your Perfect Wing Base with 2x Latte Art World Champion",
+        "url": "https://www.youtube.com/watch?v=UcuOfXGvvUc",
+        "kind": "原影片页及转录 · 仅见封面，未看影片"
+      },
+      {
+        "author": "Coffeefusion（现页面频道名 BrewBuds Club）",
+        "title": "Coffeefusion Latte Art Tutorial - Winged Tulip Guide",
+        "url": "https://www.youtube.com/watch?v=1EcD9c1tr6E",
+        "kind": "原影片页及转录 · 仅见封面，未看影片"
+      }
+    ]
+  },
+  "AtlasSwan": {
+    "status": "study",
+    "observation": "本作结合倾倒与雕针收喙，列为创作试作。所列出处教学的是自由倾倒天鹅。",
+    "difference": "实拍用细颈和小心形头收尾；这些自由倾倒来源不支持本作雕针步骤。",
+    "sources": [
+      {
+        "author": "Nick Vink；Lattiz / FrieslandCampina Professional（摄影：Medea Huisman）",
+        "title": "the swan",
+        "url": "https://www.lattiz.com/en/learn-how-make-perfect-latte-art-swan-smart-milk-solution-lattiz",
+        "kind": "官方分步实拍及成品 · 非连续影片"
+      },
+      {
+        "author": "Lance Hedrick",
+        "title": "HOW TO POUR A SWAN w/ Latte Art World Champion",
+        "url": "https://www.youtube.com/watch?v=K-QqTXVs4ds",
+        "kind": "原影片页及字幕 · 未看画面"
+      }
+    ]
+  },
+  "RefWheat": {
+    "status": "family",
+    "observation": "模拟用两段收窄摆纹再拉中线。麦穗原帖只核到文案，可视对照来自 Rosetta 倒奶中封面。",
+    "difference": "本作有纵向穗芯和两侧宽摆纹；尚无已核同款麦穗成品，仅列摆纹叶片家族。",
+    "sources": [
+      {
+        "author": "Verve Coffee Roasters",
+        "title": "How to Pour a Rosetta",
+        "url": "https://www.vervecoffee.com/blogs/the-verve-blog/how-to-pour-rosetta-latte-art",
+        "kind": "官方动作正文及倒奶中封面 · 未核成品"
+      },
+      {
+        "author": "谢溢宸 Luke（@luke__1125）",
+        "title": "｜wiggle｜麦穗线条晃动教学",
+        "url": "https://www.instagram.com/reel/DHn4QOuTG37/",
+        "kind": "原影片帖及作者文案 · 未看画面"
+      },
+      {
+        "author": "咖啡脑瓜（原页简介自述从业九年咖啡培训）",
+        "title": "三叶麦穗｜拉花教学 进阶图形 细节看这里！",
+        "url": "https://m.bilibili.com/video/BV12V4y167gj/",
+        "kind": "原影片页及标题简介 · 未看画面"
+      }
+    ]
+  },
+  "RefSwan": {
+    "status": "family",
+    "observation": "模拟用两段偏侧摆纹、侧拉、弯颈与头部曲线，最后雕针收喙。实拍出处支持天鹅家族。",
+    "difference": "实拍颈细、头为小心形；本作颈宽、圆头尖喙，雕针收喙不属于所列自由倾倒教学。",
+    "sources": [
+      {
+        "author": "Nick Vink；Lattiz / FrieslandCampina Professional（摄影：Medea Huisman）",
+        "title": "the swan",
+        "url": "https://www.lattiz.com/en/learn-how-make-perfect-latte-art-swan-smart-milk-solution-lattiz",
+        "kind": "官方分步实拍及成品 · 非连续影片"
+      },
+      {
+        "author": "Lance Hedrick",
+        "title": "HOW TO POUR A SWAN w/ Latte Art World Champion",
+        "url": "https://www.youtube.com/watch?v=K-QqTXVs4ds",
+        "kind": "原影片页及字幕 · 未看画面"
+      }
+    ]
+  },
+  "RefLeaf": {
+    "status": "family",
+    "observation": "模拟连续摆纹回退，短推后穿心。已核实拍的叶片与中轴属于 Rosetta 家族。",
+    "difference": "实拍有回卷包底，本作为更宽且均匀的细羽扇形，轮廓并非同款。",
+    "sources": [
+      {
+        "author": "BrewBuds Club / Coffeefusion",
+        "title": "Latte Art Rosetta - Step-by-Step Guide",
+        "url": "https://brewbuds.club/blogs/news/latte-art-rosetta",
+        "kind": "官方分步实拍及成品 · 未看影片"
+      },
+      {
+        "author": "Emilee Bryant",
+        "title": "ROSETTAS (4 STYLES)- LATTE ART TUTORIAL",
+        "url": "https://www.youtube.com/watch?v=ADzT6A-Paec",
+        "kind": "原影片页及字幕 · 未看画面"
+      }
+    ]
+  },
+  "RefRippleTulip": {
+    "status": "family",
+    "observation": "模拟先摆纹打底，再三次推叠并穿心。原教学转录支持翼底加郁金香家族。",
+    "difference": "本作翼纹包围较低、中央瓣细长；来源只见浇注中封面，未核无遮挡完成品。",
+    "sources": [
+      {
+        "author": "Coffeefusion（现页面频道名 BrewBuds Club）",
+        "title": "Coffeefusion Tutorials - The Wing Tulip Examined",
+        "url": "https://www.youtube.com/watch?v=yzMVZU5IujU",
+        "kind": "原影片页及转录 · 封面有遮字，未核成品"
+      },
+      {
+        "author": "Lance Hedrick",
+        "title": "HOW TO RIPPLE: Pouring your Perfect Wing Base with 2x Latte Art World Champion",
+        "url": "https://www.youtube.com/watch?v=UcuOfXGvvUc",
+        "kind": "原影片页及转录 · 仅见封面，未看影片"
+      },
+      {
+        "author": "Coffeefusion（现页面频道名 BrewBuds Club）",
+        "title": "Coffeefusion Latte Art Tutorial - Winged Tulip Guide",
+        "url": "https://www.youtube.com/watch?v=1EcD9c1tr6E",
+        "kind": "原影片页及转录 · 仅见封面，未看影片"
+      }
+    ]
+  },
+  "RefPhoenix": {
+    "status": "family",
+    "observation": "模拟先做独立羽底，再做侧翼与卷颈，最后雕针收喙。已核 Phoenix 实拍为双翅天鹅。",
+    "difference": "实拍两翼连接鸟身，没有本作下方分离花座；独立羽底和雕针组合仅作家族延伸。",
+    "sources": [
+      {
+        "author": "Ivan Bez／Latte Art Guide（原页介绍为创办人及有十年经验的咖啡师）",
+        "title": "Latte Art Phoenix",
+        "url": "https://www.latteartguide.com/phoenix-latte-art/",
+        "kind": "原作者分步实拍及成品 · 未看影片"
+      },
+      {
+        "author": "Chris Lin 林子軒／@chrislin4.0",
+        "title": "Latte art tutorial - Phoenix",
+        "url": "https://www.instagram.com/reel/CsEekNjhTEo/",
+        "kind": "原影片帖及作者文案 · 未看画面"
+      },
+      {
+        "author": "Asaf Rauch／Barista Swag／@latte_art_tutorials",
+        "title": "Step by step Phoenix Lake Latte Art",
+        "url": "https://www.instagram.com/reel/DWUkCkbAVZ9/",
+        "kind": "原影片帖及技法文字 · 未看画面"
+      }
+    ]
+  },
+  "RefHearts": {
+    "status": "family",
+    "observation": "模拟摆纹打底后分两次推入白团，再穿心。原作者文字支持前后叠心，实拍对照为多层郁金香。",
+    "difference": "本作两枚细长心叠在密集羽纹底上；已核实拍是多层宽弧瓣，并非双心同款。",
+    "sources": [
+      {
+        "author": "Lattiz / FrieslandCampina Professional；示范Rob Clarijs；文字与摄影Joey Rietveld",
+        "title": "the tulip",
+        "url": "https://www.lattiz.com/en/learn-how-make-perfect-latte-art-tulip-smart-milk-solution-lattiz",
+        "kind": "官方分步实拍及多层成品"
+      },
+      {
+        "author": "Coffee to Art（原频道自述多年咖啡师、培训同事；未核获冠军或认证资历）",
+        "title": "Latte Art tutorial - Double heart",
+        "url": "https://www.youtube.com/watch?v=Rj_PNkNYzdc",
+        "kind": "原影片页及动作文字 · 未看画面"
+      },
+      {
+        "author": "Seven Miles Coffee Roasters；Josh / Coffee Science and Education Centre",
+        "title": "Latte Art Tulip: A Step by Step Guide",
+        "url": "https://www.youtube.com/watch?v=CW2fpNgENYM",
+        "kind": "原影片页及字幕 · 未看画面"
+      }
+    ]
+  },
+  "RefWhiteHeart": {
+    "status": "family",
+    "observation": "低壶铺开白团，保持接触抬壶穿过中心，行进中收流。",
+    "difference": "教学展示真实牛奶；模拟记录的是屏幕壶位、壶高和流量。",
+    "sources": [
+      {
+        "author": "Clive Coffee",
+        "title": "Latte Art: How to Pour a Heart",
+        "url": "https://clivecoffee.com/blogs/learn/latte-art-how-to-pour-a-heart",
+        "kind": "单心教学正文及分步实拍"
+      }
+    ]
+  },
+  "RefTulip": {
+    "status": "family",
+    "observation": "模拟摆纹打底后五次推叠，再穿心。星巴克官方实拍可见宽外层、较小上层和顶心。",
+    "difference": "本作上部叶瓣细长、底弧密集；实拍层间咖啡色更清楚，层数也不同。",
+    "sources": [
+      {
+        "author": "Starbucks at Home（星巴克官方）",
+        "title": "How to Make a Latte Art Tulip",
+        "url": "https://athome.starbucks.com/how-to-guide/how-make-latte-art-tulip",
+        "kind": "官方步骤文字及实拍成品、倒奶静帧"
+      },
+      {
+        "author": "Emilee Bryant",
+        "title": "How To Stack (Tulips)",
+        "url": "https://www.youtube.com/watch?v=KwAVCpwSImo",
+        "kind": "原影片页及字幕 · 未看画面"
+      },
+      {
+        "author": "Seven Miles Coffee Roasters；讲解者 Josh（Coffee Science and Education Centre）",
+        "title": "Latte Art Tulip: A Step by Step Guide",
+        "url": "https://www.youtube.com/watch?v=CW2fpNgENYM",
+        "kind": "原影片页及字幕 · 未看画面"
+      },
+      {
+        "author": "Barista Hustle",
+        "title": "Stacks（公开术语页）",
+        "url": "https://www.baristahustle.com/glossary/stacks/",
+        "kind": "公开术语正文 · 未看链接影片"
+      }
+    ]
+  },
+  "AtlasRippleHeart": {
+    "status": "family",
+    "observation": "摆缸心：Ivan Bez 原作者分步实拍可见环纹两肩与白芯，提缸细流穿心。仅列家族级。",
+    "difference": "模拟弧纹比实拍规整，心尖仍短；实拍尾端有延伸细线，尚非同款完成品。",
+    "sources": [
+      {
+        "author": "Ivan Bez / Latte Art Guide",
+        "title": "How to Make a Latte Art Heart (Step-by-Step Guide)",
+        "url": "https://www.latteartguide.com/latte-art-heart/",
+        "kind": "原作者分步实拍及成品 · 未看影片"
+      },
+      {
+        "author": "European Coffee Trip；教学页署名 Ales Pospisil",
+        "title": "Latte Art For Beginners: How To Pour Heart (Latte Art Tutorial)",
+        "url": "https://europeancoffeetrip.com/latte-art-for-beginners-heart/",
+        "kind": "官方教学页及影片转录 · 未看画面"
+      },
+      {
+        "author": "Clive Coffee",
+        "title": "Latte Art: How to Pour a Heart",
+        "url": "https://clivecoffee.com/blogs/learn/latte-art-how-to-pour-a-heart",
+        "kind": "原始教学正文 · 未核画面"
+      }
+    ]
+  }
+}

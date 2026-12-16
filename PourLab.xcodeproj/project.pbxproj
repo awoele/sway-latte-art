@@ -1,0 +1,619 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CF6741AF674791AAF53FAF58 /* PourWrist.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 6C7374358A4DF5FDEC275FFC /* PourWrist.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		283D786074D54637682501FC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E96857C58F716104CAEAD648 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4478706A63DCA1E6E5B46A03;
+			remoteInfo = PourLab;
+		};
+		FE77C1717F40EFA44457F8A5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E96857C58F716104CAEAD648 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F628B6919D3B52058A9E0E4E;
+			remoteInfo = PourWrist;
+		};
+		B186D64144BEEACCA402AC39 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E96857C58F716104CAEAD648 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F628B6919D3B52058A9E0E4E;
+			remoteInfo = PourWrist;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F80EA4B07F3180A9884E154F /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				CF6741AF674791AAF53FAF58 /* PourWrist.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		6C7374358A4DF5FDEC275FFC /* PourWrist.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PourWrist.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		93C2335BCE2D5EA90D6125C2 /* PourLabUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PourLabUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		85E49AE02819E5A95E66FCEF /* PourWristUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PourWristUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E9FCAA837829160E6F361AAE /* PourLab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PourLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		04F7054847BDB0ACEB303936 /* Core */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Core; sourceTree = "<group>"; };
+		12DB0919A004ECB64697A63A /* Wrist */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Wrist; sourceTree = "<group>"; };
+		B519C96FFF330723EEE69C95 /* UITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = UITests; sourceTree = "<group>"; };
+		A424CE9D3232324DB441BE12 /* WristUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = WristUITests; sourceTree = "<group>"; };
+		CE6BC31F5C6BAE00687A7582 /* Shared */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Shared; sourceTree = "<group>"; };
+		EF479F69FB26D7172099C242 /* Phone */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Phone; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		302D7728EF8B9F69FD1B038B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C510D203AB0E445EC915533 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6773BFEE2C12628B1465E911 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A15F4F917452CE30D3F6D913 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		62BCE9422FF2D14F69AB80A1 = {
+			isa = PBXGroup;
+			children = (
+				EF479F69FB26D7172099C242 /* Phone */,
+				04F7054847BDB0ACEB303936 /* Core */,
+				12DB0919A004ECB64697A63A /* Wrist */,
+				CE6BC31F5C6BAE00687A7582 /* Shared */,
+				B519C96FFF330723EEE69C95 /* UITests */,
+				A424CE9D3232324DB441BE12 /* WristUITests */,
+				FE0A091FDBFB3E9C31B7A1BD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FE0A091FDBFB3E9C31B7A1BD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E9FCAA837829160E6F361AAE /* PourLab.app */,
+				6C7374358A4DF5FDEC275FFC /* PourWrist.app */,
+				93C2335BCE2D5EA90D6125C2 /* PourLabUITests.xctest */,
+				85E49AE02819E5A95E66FCEF /* PourWristUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4478706A63DCA1E6E5B46A03 /* PourLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A9128E29FD963681076AFFE /* Build configuration list for PBXNativeTarget "PourLab" */;
+			buildPhases = (
+				3122F5E55E9862938262733C /* Sources */,
+				302D7728EF8B9F69FD1B038B /* Frameworks */,
+				1062EF0D32DBE04ED55F86E6 /* Resources */,
+				F80EA4B07F3180A9884E154F /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AC7C909951928CE0BB94DEDF /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				04F7054847BDB0ACEB303936 /* Core */,
+				CE6BC31F5C6BAE00687A7582 /* Shared */,
+				EF479F69FB26D7172099C242 /* Phone */,
+			);
+			name = PourLab;
+			productName = PourLab;
+			productReference = E9FCAA837829160E6F361AAE /* PourLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+		550E5738BBD245BDB268E5E6 /* PourLabUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B4196C8C485500245512D613 /* Build configuration list for PBXNativeTarget "PourLabUITests" */;
+			buildPhases = (
+				BE27D243DE9B02772984E8AF /* Sources */,
+				3C510D203AB0E445EC915533 /* Frameworks */,
+				F7B15EC7AA0A86CE2BAB6738 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3C4C0F8666819B94E7B8EC03 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B519C96FFF330723EEE69C95 /* UITests */,
+			);
+			name = PourLabUITests;
+			productName = PourLabUITests;
+			productReference = 93C2335BCE2D5EA90D6125C2 /* PourLabUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		1FAE40B55A20A3EA405DA6EF /* PourWristUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9A404BFFB8C35A2CB27B2DEB /* Build configuration list for PBXNativeTarget "PourWristUITests" */;
+			buildPhases = (
+				ECEA3633F48310ADB3CBD9A8 /* Sources */,
+				6773BFEE2C12628B1465E911 /* Frameworks */,
+				E2AE440015FE1EBB527DBD31 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				392D54C4E3F1B6C399691DD3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A424CE9D3232324DB441BE12 /* WristUITests */,
+			);
+			name = PourWristUITests;
+			productName = PourWristUITests;
+			productReference = 85E49AE02819E5A95E66FCEF /* PourWristUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		F628B6919D3B52058A9E0E4E /* PourWrist */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F40F8D6C0DFC868B7B00C5AC /* Build configuration list for PBXNativeTarget "PourWrist" */;
+			buildPhases = (
+				F7C2C7E27F22AB32445F3941 /* Sources */,
+				A15F4F917452CE30D3F6D913 /* Frameworks */,
+				E3D2F4A837DC20FD98CB9790 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				12DB0919A004ECB64697A63A /* Wrist */,
+				CE6BC31F5C6BAE00687A7582 /* Shared */,
+			);
+			name = PourWrist;
+			productName = PourWrist;
+			productReference = 6C7374358A4DF5FDEC275FFC /* PourWrist.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E96857C58F716104CAEAD648 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1FAE40B55A20A3EA405DA6EF = { TestTargetID = F628B6919D3B52058A9E0E4E; };
+					550E5738BBD245BDB268E5E6 = {
+						TestTargetID = 4478706A63DCA1E6E5B46A03;
+					};
+				};
+			};
+			buildConfigurationList = 4C7D77EE0591D9380920ADB5 /* Build configuration list for PBXProject "PourLab" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				en,
+				Base,
+			);
+			mainGroup = 62BCE9422FF2D14F69AB80A1;
+			minimizedProjectReferenceProxies = 1;
+			productRefGroup = FE0A091FDBFB3E9C31B7A1BD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4478706A63DCA1E6E5B46A03 /* PourLab */,
+				F628B6919D3B52058A9E0E4E /* PourWrist */,
+				550E5738BBD245BDB268E5E6 /* PourLabUITests */,
+				1FAE40B55A20A3EA405DA6EF /* PourWristUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1062EF0D32DBE04ED55F86E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3D2F4A837DC20FD98CB9790 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7B15EC7AA0A86CE2BAB6738 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E2AE440015FE1EBB527DBD31 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3122F5E55E9862938262733C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE27D243DE9B02772984E8AF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECEA3633F48310ADB3CBD9A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7C2C7E27F22AB32445F3941 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3C4C0F8666819B94E7B8EC03 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4478706A63DCA1E6E5B46A03 /* PourLab */;
+			targetProxy = 283D786074D54637682501FC /* PBXContainerItemProxy */;
+		};
+		392D54C4E3F1B6C399691DD3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F628B6919D3B52058A9E0E4E /* PourWrist */;
+			targetProxy = FE77C1717F40EFA44457F8A5 /* PBXContainerItemProxy */;
+		};
+		AC7C909951928CE0BB94DEDF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F628B6919D3B52058A9E0E4E /* PourWrist */;
+			targetProxy = B186D64144BEEACCA402AC39 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0AEAE0562997F14BC7D34E78 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Sway";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_NSMotionUsageDescription = "倒奶时读取手腕姿态来控制落点和流量，离开后停止。";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "$(POUR_BUNDLE_ID)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(POUR_BUNDLE_ID).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		16F552C81467F9DF8C69E7AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(POUR_BUNDLE_ID).uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = PourLab;
+			};
+			name = Release;
+		};
+		796DE5F4CE92317380877A06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(POUR_BUNDLE_ID).watchkitapp.uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = PourWrist;
+			};
+			name = Release;
+		};
+		1957D1C2DAF866B6FDC83AB1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Sway";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(POUR_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		1D8C0C6B1D22EA8C7669B263 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 50;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = "zh-Hans";
+
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MARKETING_VERSION = 1.6;
+				POUR_BUNDLE_ID = studio.pourlab.freepour;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		37861C1AF294A264A955286A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Sway";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_NSMotionUsageDescription = "倒奶时读取手腕姿态来控制落点和流量，离开后停止。";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "$(POUR_BUNDLE_ID)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(POUR_BUNDLE_ID).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		690D9CC82085B669F7A596B9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Sway";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(POUR_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B03FC8DCF2C172FD5F042730 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(POUR_BUNDLE_ID).uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = PourLab;
+			};
+			name = Debug;
+		};
+		A2B542956D4103EEE9517E4D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(POUR_BUNDLE_ID).watchkitapp.uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = PourWrist;
+			};
+			name = Debug;
+		};
+		BFD315016DE16320F7E2120C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 50;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = "zh-Hans";
+
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MARKETING_VERSION = 1.6;
+				POUR_BUNDLE_ID = studio.pourlab.freepour;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3A9128E29FD963681076AFFE /* Build configuration list for PBXNativeTarget "PourLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				690D9CC82085B669F7A596B9 /* Debug */,
+				1957D1C2DAF866B6FDC83AB1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4C7D77EE0591D9380920ADB5 /* Build configuration list for PBXProject "PourLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BFD315016DE16320F7E2120C /* Debug */,
+				1D8C0C6B1D22EA8C7669B263 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B4196C8C485500245512D613 /* Build configuration list for PBXNativeTarget "PourLabUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B03FC8DCF2C172FD5F042730 /* Debug */,
+				16F552C81467F9DF8C69E7AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9A404BFFB8C35A2CB27B2DEB /* Build configuration list for PBXNativeTarget "PourWristUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2B542956D4103EEE9517E4D /* Debug */,
+				796DE5F4CE92317380877A06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F40F8D6C0DFC868B7B00C5AC /* Build configuration list for PBXNativeTarget "PourWrist" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37861C1AF294A264A955286A /* Debug */,
+				0AEAE0562997F14BC7D34E78 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E96857C58F716104CAEAD648 /* Project object */;
+}
